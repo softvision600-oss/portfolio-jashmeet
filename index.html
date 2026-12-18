@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jashmeet Matharu | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar glass">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Jashmeet<span>.</span></a>
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container">
+        <div class="hero-card glass reveal">
+          <span class="badge">Welcome to my portfolio</span>
+          <h1>Hi, I'm <span class="gradient-text">Jashmeet Matharu</span></h1>
+          <p class="hero-subtitle">
+            Bachelor of Computer Applications (BCA) student at Softvision College with a
+            strong foundation in programming, AI fundamentals, and practical software
+            solutions.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Education</h2>
+        <div class="timeline">
+          <article class="glass card reveal">
+            <div class="card-header">
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <span class="pill">8.10 CGPA</span>
+            </div>
+            <p class="institution">Softvision College</p>
+            <p class="card-desc">
+              Focused on computer applications, software development, and foundational
+              computing concepts.
+            </p>
+          </article>
+
+          <article class="glass card reveal">
+            <div class="card-header">
+              <h3>12th Standard (Senior Secondary)</h3>
+              <span class="pill">CBSE</span>
+            </div>
+            <p class="institution">Central Board of Secondary Education</p>
+            <p class="card-desc">
+              Completed higher secondary education under the CBSE curriculum.
+            </p>
+          </article>
+
+          <article class="glass card reveal">
+            <div class="card-header">
+              <h3>10th Standard (Secondary)</h3>
+              <span class="pill">CBSE</span>
+            </div>
+            <p class="institution">Central Board of Secondary Education</p>
+            <p class="card-desc">
+              Completed secondary school education under the CBSE curriculum.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Certifications</h2>
+        <div class="grid grid-3">
+          <article class="glass card cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">AI</div>
+            <h3>Introduction to Artificial Intelligence</h3>
+            <p class="card-desc">
+              Foundational concepts of artificial intelligence, machine learning, and
+              intelligent systems.
+            </p>
+          </article>
+
+          <article class="glass card cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">IICT</div>
+            <h3>IICT Certifications</h3>
+            <p class="card-desc">
+              Technical certification covering core information and communication
+              technology skills.
+            </p>
+          </article>
+
+          <article class="glass card cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Introduction to HTML</h3>
+            <p class="card-desc">
+              Semantic HTML5 structure, web accessibility basics, and modern document
+              markup.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Projects</h2>
+        <div class="grid grid-2">
+          <article class="glass card project-card reveal">
+            <div class="project-content">
+              <h3>Face Recognition</h3>
+              <p class="card-desc">
+                A computer vision project that detects and recognizes human faces,
+                demonstrating practical application of AI and image processing concepts.
+              </p>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Computer Vision</span>
+                <span class="tag">AI</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a
+                href="https://github.com/yourusername/face-recognition"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-github"
+              >
+                GitHub Repo &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="glass card project-card reveal">
+            <div class="project-content">
+              <h3>House Helping Excel Sheet</h3>
+              <p class="card-desc">
+                A structured Excel workbook designed to organize, track, and manage
+                household tasks, expenses, and schedules efficiently.
+              </p>
+              <div class="tags">
+                <span class="tag">Microsoft Excel</span>
+                <span class="tag">Data Organization</span>
+                <span class="tag">Automation</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a
+                href="https://github.com/yourusername/house-helping-excel-sheet"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-github"
+              >
+                GitHub Repo &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Contact Details</h2>
+        <div class="glass contact-card reveal">
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="contact-label">Name</span>
+              <p class="contact-value">Jashmeet Matharu</p>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <p class="contact-value">
+                <a href="mailto:jasmatharu25@gmail.com">jasmatharu25@gmail.com</a>
+              </p>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:jasmatharu25@gmail.com" class="btn btn-primary">
+              Send Email
+            </a>
+            <button type="button" id="copyEmailBtn" class="btn btn-secondary">
+              Copy Email
+            </button>
+          </div>
+          <p id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Jashmeet Matharu. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
